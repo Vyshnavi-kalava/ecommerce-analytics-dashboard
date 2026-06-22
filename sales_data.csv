@@ -1,0 +1,26 @@
+category,product_name,stock_remaining,reorder_level
+Electronics,Wireless Earbuds,52,15
+Electronics,Smartphone Cover,70,15
+Electronics,Bluetooth Speaker,61,15
+Electronics,Power Bank,7,15
+Electronics,Smartwatch,11,15
+Fashion,Men Casual Shirt,35,15
+Fashion,Women Kurti,49,15
+Fashion,Running Shoes,17,15
+Fashion,Denim Jacket,53,15
+Fashion,Backpack,25,15
+Home & Kitchen,Non-Stick Pan,67,15
+Home & Kitchen,LED Desk Lamp,31,15
+Home & Kitchen,Storage Organizer,80,15
+Home & Kitchen,Electric Kettle,69,15
+Home & Kitchen,Cushion Cover Set,2,15
+Books,Fiction Bestseller,48,15
+Books,Self-Help Guide,45,15
+Books,Competitive Exam Prep,61,15
+Books,Comics Pack,69,15
+Books,Cookbook,62,15
+Beauty,Face Serum,44,15
+Beauty,Lip Balm Combo,72,15
+Beauty,Hair Oil,64,15
+Beauty,Sunscreen SPF50,41,15
+Beauty,Face Wash,49,15
